@@ -30,3 +30,6 @@ Kount allows developers to download and build the SDK library from the [[Java SD
 * Integrate into your IDE
   * IntelliJ IDEA and recent Eclipse packages have full support for Maven projects
   * with Eclise you can also use the command `mvn eclipse:eclipse` to generate classpath and project files to be used by this IDE
+* Generated binary (`.jar`) can be found in `kount-ris-sdk/target` and
+  * can be added directly to a project as a dependency
+  * can be deployed to your local Maven repository and referred by the pom snippet provided in the Maven dependency section
