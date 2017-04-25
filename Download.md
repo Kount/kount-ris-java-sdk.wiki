@@ -26,7 +26,7 @@ Kount allows developers to download and build the SDK library from the [[Java SD
     * `git clone https://github.com/Kount/kount-ris-java-sdk.git`
     * `git clone git@github.com:Kount/kount-ris-java-sdk.git`
 * Compile and build
-  * mvn clean package
+  * `mvn clean package` -- this command would generate documentation (javadoc), compile and build the SDK, run a predefined set of unit and integration tests, and in the end would wrap everything together.
 * Integrate into your IDE
   * IntelliJ IDEA and recent Eclipse packages have full support for Maven projects
   * with Eclise you can also use the command `mvn eclipse:eclipse` to generate classpath and project files to be used by this IDE
