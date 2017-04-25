@@ -11,7 +11,8 @@ Before you make your RIS call, you need to have received (or created) the follow
 
 Currently, all of the above parameters except `saltPhrase` need to be set through corresponding methods for each `Request` object that you create. 
 `saltPhrase` must be set as a system variable available through `System.getProperty("kount.salt.phrase");`. You can set it:
-* through the command line like `-Dkount.salt.phrase=saltPhrase`    or
-* through loading a configuration properties file following the Java `Properties` convention: `kount.salt.phrase=saltPhrase`
+* on the command line like `-Dkount.salt.phrase=saltPhrase`    or
+* through a configuration properties file that your application is going to read and load: `kount.salt.phrase=saltPhrase`
 
 ### Creating request objects
+**TODO**
