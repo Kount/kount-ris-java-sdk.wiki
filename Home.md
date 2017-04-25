@@ -4,9 +4,10 @@ On these pages, we present in simple steps the installation, configuration and u
 
 More detailed documentation about the SDK API as well as a couple of interesting examples can be found at the Kount RIS Java SDK Page @ github pages.
 
-## Basic step
+## Learn the Basics
 * [[Requirements|Requirements]]
 * [[Downloading the SDK|Download]]
+* [[Your first RIS Request|Making requests]]
 
 ## Recent updates
 
