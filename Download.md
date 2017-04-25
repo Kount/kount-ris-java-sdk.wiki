@@ -18,4 +18,15 @@ where `${kount.sdk.version}` is the library release which you are going to use (
 
 ### Building the SDK from sources
 
-Kount allows developers to download and clone 
+Kount allows developers to download and build the SDK library from the [[Java SDK github repository|https://github.com/Kount/kount-ris-java-sdk]]. Please follow the next steps if you need help with this process:
+
+* Clone the [[SDK repository|https://github.com/Kount/kount-ris-java-sdk]] to your machine
+  * use your preferred Git client
+  * console:
+    * `git clone https://github.com/Kount/kount-ris-java-sdk.git`
+    * `git clone git@github.com:Kount/kount-ris-java-sdk.git`
+* Compile and build
+  * mvn clean package
+* Integrate into your IDE
+  * IntelliJ IDEA and recent Eclipse packages have full support for Maven projects
+  * with Eclise you can also use the command `mvn eclipse:eclipse` to generate classpath and project files to be used by this IDE
