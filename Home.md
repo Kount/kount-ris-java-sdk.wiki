@@ -9,7 +9,10 @@ More detailed documentation about the SDK API as well as a couple of interesting
 * [[Downloading the SDK|Download]]
 * [[Your first RIS Request|Making requests]]
 
-## Recent updates
+## Advanced
+* [[Advanced features and parameter documentation|Advanced]]
+
+## Update log
 
 * Version `6.5.0-SNAPSHOT`, mm/dd/yyyy
     * SALT phrase configurable as system variable
