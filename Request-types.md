@@ -1,4 +1,6 @@
-Here we discuss the request types supported by the Kount RIS Java SDK.
+Here we discuss the request types supported by the Kount RIS Java SDK and mandatory/optional parameters.
+
+### Request types
 
 There are two major `Request` types: `Inquiry` and `Update`. Their handling by the RIS service can be configured by setting the `MODE` parameter to the correct value.
 
@@ -15,7 +17,28 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 
 | `Update MODE` | SDK Constant               | Description                                                      |
 |:-------------:|:---------------------------|:-----------------------------------------------------------------|
-| `Q`           | `UpdateMode.NO_RESPONSE`   | Default update mode, only sends the update event                 |
-| `P`           | `UpdateMode.WITH_RESPONSE` | Sends the update event and RIS service returns a status response |
+| `U`           | `UpdateMode.NO_RESPONSE`   | Default update mode, only sends the update event                 |
+| `X`           | `UpdateMode.WITH_RESPONSE` | Sends the update event and RIS service returns a status response |
 
+### Mandatory parameters
+
+| Parameter name | Setter | `Q` | `P` | `W` | `J` | `U` | `X` |
+|:--------------:|:-------|:---:|:---:|:---:|:---:|:---:|:---:|
+| `MODE`         |        |     |     |     |     |     |     | 
+| `VERS`         |        |     |     |     |     |     |     |
+| `MERC`         |        |     |     |     |     |     |     |
+| `SITE`         |        |     |     |     |     |     |     |
+| `SESS`         |        |     |     |     |     |     |     |
+| `CURR`         |        |     |     |     |     |     |     |
+| `TOTL`         |        |     |     |     |     |     |     |
+| `CUSTOMER_ID`  |        |     |     |     |     |     |     |
+| `PTYP`         |        |     |     |     |     |     |     |
+| `IPAD`         |        |     |     |     |     |     |     |
+| `MACK`         |        |     |     |     |     |     |     |
+| `TRAN`         |        |     |     |     |     |     |     |
+| `PROD_TYPE`    |        |     |     |     |     |     |     |
+| `PROD_ITEM`    |        |     |     |     |     |     |     |
+| `PROD_QUANT`   |        |     |     |     |     |     |     |
+| `PROD_PRICE`   |        |     |     |     |     |     |     |
+| `ANID`         |        |     |     |     |     |     |     |
 ---
