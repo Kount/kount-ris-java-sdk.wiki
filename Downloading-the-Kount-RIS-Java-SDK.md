@@ -1,5 +1,3 @@
-## Downloading the Kount RIS Java SDK
-
 We provide a couple of ways to obtain the Java SDK: either retrieving it as an [[Apache Maven|http://maven.apache.org]] dependency, or building the binary `.jar` file from source.
 
 ### Maven dependency
