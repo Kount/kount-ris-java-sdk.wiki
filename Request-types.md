@@ -27,15 +27,15 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `MODE`         | `setMode`                   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
 | `VERS`         | `setVersion`                | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | `MERC`         | `setMerchantId`             | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| `SITE`         | `setWebsite`                |     |     |     |     |     |     |
+| `SITE`         | `setWebsite`                | :white_check_mark:    |:white_check_mark:     | :white_check_mark:    |     |     |     |
 | `SESS`         | `setSessionId`              | :white_check_mark: | :white_check_mark: | :white_check_mark: | | :white_check_mark: | :white_check_mark: |
 | `CURR`         | `setCurrency`               | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |     |     |
 | `TOTL`         | `setTotl`                   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |     |     |
 | `CUSTOMER_ID`  | `setKcCustomerId`           |     |     | :white_check_mark: | :white_check_mark:  |     |     |
-| `PTYP`         |                             |     |     |     |     |     |     |
-| `IPAD`         | `setIpAddress`              |     |     |     |     |     |     |
-| `MACK`         | `setMerchantAcknowledgment` |     |     |     |     |     |     |
-| `TRAN`         | `setTransactionId`          |     |     |     |     |     |     |
+| `PTYP`         |                             | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |     |     |
+| `IPAD`         | `setIpAddress`              | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |     |     |
+| `MACK`         | `setMerchantAcknowledgment` | :white_check_mark: | :white_check_mark: |:white_check_mark:  | | :white_check_mark: | :white_check_mark: |
+| `TRAN`         | `setTransactionId`          |     |     |     |     | :white_check_mark: | :white_check_mark: |
 | `PROD_TYPE`    |                             |     |     |     |     |     |     |
 | `PROD_ITEM`    |                             |     |     |     |     |     |     |
 | `PROD_QUANT`   |                             |     |     |     |     |     |     |
