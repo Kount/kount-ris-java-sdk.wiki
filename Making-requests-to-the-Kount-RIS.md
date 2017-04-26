@@ -1,5 +1,3 @@
-## Making requests to the Kount RIS
-
 ### Configuration prerequisites and requirements
 
 Before you make your RIS call, you need to have received (or created) the following data from Kount:
