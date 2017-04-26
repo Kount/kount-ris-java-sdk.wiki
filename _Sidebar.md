@@ -15,3 +15,5 @@
   * [[Explanation of the request|Making-requests-to-the-Kount-RIS#explanation-of-the-request]]
 * [[Advanced documentation|Advanced]]
   * [[Request types|Request-types]]
+    * [[Request types|Request-types#request-types]]
+    *[[Mandatory Parameters|Request-types#mandatory-parameters]]
