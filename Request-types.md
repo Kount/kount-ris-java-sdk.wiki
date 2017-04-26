@@ -1,0 +1,21 @@
+Here we discuss the request types supported by the Kount RIS Java SDK.
+
+There are two major `Request` types: `Inquiry` and `Update`. Their handling by the RIS service can be configured by setting the `MODE` parameter to the correct value.
+
+`Inquiry` type should be used for initial registration of the purchase in the Kount system. It has four available values for the `MODE` parameter.
+
+| `Inquiry MODE` | SDK Constant                    | Description                                         |
+|:--------------:|:--------------------------------|:----------------------------------------------------|
+| `Q`            | `InquiryMode.INITIAL_INQUIRY`   | Default inquiry mode, internet order type           |
+| `P`            | `InquiryMode.PHONE_ORDER`       | Used to analyze a phone-received order              |
+| `W`            | `InquiryMode.KC_FULL_INQUIRY_W` | Kount Central full inquiry with returned thresholds |
+| `J`            | `InquiryMode.KC_FULL_INQUIRY_J` | Kount Central fast inquiry with just thresholds     |
+
+`Update` type should be used whenever there are changes to a given order and the merchant wants them reflected into the Kount system. `Update` has two available values for the `MODE` parameter.
+
+| `Update MODE` | SDK Constant               | Description                                                      |
+|:-------------:|:---------------------------|:-----------------------------------------------------------------|
+| `Q`           | `UpdateMode.NO_RESPONSE`   | Default update mode, only sends the update event                 |
+| `P`           | `UpdateMode.WITH_RESPONSE` | Sends the update event and RIS service returns a status response |
+
+---
