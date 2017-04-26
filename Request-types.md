@@ -25,13 +25,13 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | Parameter name | Setter                      | `Q` | `P` | `W` | `J` | `U` | `X` |
 |:--------------:|:----------------------------|:---:|:---:|:---:|:---:|:---:|:---:|
 | `MODE`         | `setMode`                   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
-| `VERS`         | `setVersion`                |     |     |     |     |     |     |     |
-| `MERC`         | `setMerchantId`             |     |     |     |     |     |     |
+| `VERS`         | `setVersion`                | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| `MERC`         | `setMerchantId`             | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | `SITE`         | `setWebsite`                |     |     |     |     |     |     |
-| `SESS`         | `setSessionId`              |     |     |     |     |     |     |
-| `CURR`         | `setCurrency`               |     |     |     |     |     |     |
-| `TOTL`         | `setTotl`                   |     |     |     |     |     |     |
-| `CUSTOMER_ID`  | `setKcCustomerId`           |     |     |     |     |     |     |
+| `SESS`         | `setSessionId`              | :white_check_mark: | :white_check_mark: | :white_check_mark: | | :white_check_mark: | :white_check_mark: |
+| `CURR`         | `setCurrency`               | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |     |     |
+| `TOTL`         | `setTotl`                   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |     |     |
+| `CUSTOMER_ID`  | `setKcCustomerId`           |     |     | :white_check_mark: | :white_check_mark:  |     |     |
 | `PTYP`         |                             |     |     |     |     |     |     |
 | `IPAD`         | `setIpAddress`              |     |     |     |     |     |     |
 | `MACK`         | `setMerchantAcknowledgment` |     |     |     |     |     |     |
