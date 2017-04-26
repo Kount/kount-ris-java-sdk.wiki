@@ -79,4 +79,5 @@ Here is a short description of what's going on during request creation, followin
 `4`: IP address of the customer. The merchant can discover it or it can be obtained through the [[Data Collector|Data Collector]] service.  
 `5`: The total purchase amount represented in the lowest possible currency denomination (_example: cents for US Dollars_)
 
-Next steps: Check the [[Advanced|Advanced]] wiki page for more information on request parameters.
+---
+Next step: Check the [[Advanced|Advanced]] wiki page for detailed information on request parameters and SDK usage.
