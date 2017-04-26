@@ -34,7 +34,8 @@ Let's create a sample `Inquiry` object and then send it to the RIS service.
 		setPurchaseInformation(i);
 
 		KountRisClient client = new KountRisClient(
-			new URL("https://kount.ris/url"), new File("/path/to/api.key")); // 1
+			new URL("https://kount.ris/url"), 
+			new File("/path/to/api.key")); // 1
 
 		Response response = client.process(i);
 
@@ -63,9 +64,17 @@ Let's create a sample `Inquiry` object and then send it to the RIS service.
 		i.setCurrency("USD");
 		i.setTotal(1000); // 5
 		CartItem cartItem = new CartItem(
-			"sports", "sport product name", "sport product description", 2, 500);
+			"sports", "sport product name", 
+			"sport product description", 2, 500);
 
 		i.setCart(Collections.singletonList(cartItem));
 	}
 ```
-**TODO**
+Quick description what's going on:
+`1`: Creating the communication client, requires the RIS service url and a path to the provided API key file. The API key is set as request header for the network request.
+`2`: Setting the request mode. As mentioned previously, there are several request modes and `InquiryMode.INITIAL_INQUIRY` is the most used one. Please check the [[Advanced|Advanced]] page for more information on request modes.
+`3`: Setting a session identifier. This ID should be unique for a 30-day span and is used to track all changes regarding the purchase described in the request. More information on the [[Advanced|Advanced]] page.
+`4`: IP address of the customer. The merchant can discover it or it can be obtained through the [[Data Collector|Data Collector]] service.
+`5`: The total purchase amount represented in the lowest possible currency denomination (_example: cents for US Dollars_)
+
+Next steps: Check the [[Advanced|Advanced]] wiki page for more information on request parameters.
