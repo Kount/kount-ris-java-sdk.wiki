@@ -31,3 +31,6 @@ Kount allows developers to download and build the SDK library from the [[Java SD
 * Generated binary (`.jar`) can be found in `kount-ris-sdk/target` and
   * can be added directly to a project as a dependency
   * can be deployed to your local Maven repository and referred by the pom snippet provided in the [[Maven dependency|Download#maven-dependency]] section
+
+---
+Next step: [[Making a request to the Kount RIS|Making-requests-to-the-Kount-RIS]]
