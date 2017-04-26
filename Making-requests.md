@@ -34,7 +34,7 @@ Let's create a sample `Inquiry` object and then send it to the RIS service.
 		setPurchaseInformation(i);
 
 		KountRisClient client = new KountRisClient(
-				new URL("https://kount.ris/url"), new File("/path/to/api.key")); // 1
+			new URL("https://kount.ris/url"), new File("/path/to/api.key")); // 1
 
 		Response response = client.process(i);
 
@@ -63,7 +63,7 @@ Let's create a sample `Inquiry` object and then send it to the RIS service.
 		i.setCurrency("USD");
 		i.setTotal(1000); // 5
 		CartItem cartItem = new CartItem(
-				"sports", "sport product name", "sport product description", 2, 500);
+			"sports", "sport product name", "sport product description", 2, 500);
 
 		i.setCart(Collections.singletonList(cartItem));
 	}
