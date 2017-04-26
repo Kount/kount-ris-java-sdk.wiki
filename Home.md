@@ -7,8 +7,8 @@ More detailed documentation about the SDK API as well as a couple of interesting
 ## Learn the Basics
 * [[SDK Features|SDK Features]]
 * [[Requirements|Requirements]]
-* [[Downloading the SDK|Download]]
-* [[Your first RIS Request|Making requests]]
+* [[Downloading the SDK|Downloading-the-Kount-RIS-Java-SDK]]
+* [[Your first RIS Request|Making-requests-to-the-Kount-RIS]]
 
 ## Advanced
 * [[Advanced features and parameter documentation|Advanced]]
