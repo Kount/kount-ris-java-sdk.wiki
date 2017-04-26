@@ -14,6 +14,6 @@
   * [[Creating request objects|Making-requests-to-the-Kount-RIS#creating-request-objects]]
   * [[Explanation of the request|Making-requests-to-the-Kount-RIS#explanation-of-the-request]]
 * [[Advanced documentation|Advanced]]
-  * [[Request types|Request-types]]
+  * [[Requests and their parameters|Request-types]]
     * [[Request types|Request-types#request-types]]
     * [[Mandatory Parameters|Request-types#mandatory-parameters]]
