@@ -1,15 +1,15 @@
 ### Configuration prerequisites and requirements
 
 Before you make your RIS call, you need to have received (or created) the following data from Kount:
-* Merchant ID, 6-digit integer, referenced as `merchantId` in code snippets
-* Site ID, `siteId`
-* URL for (test) RIS calls, `serviceUrl`
+* Merchant ID, 6-digit integer, referenced as `MERCHANT_ID` in code snippets
+* Site ID, `SITE_ID`
+* URL for (test) RIS calls
 * API key, a JWT key used for authentication, `apiKey`
 * Hashing SALT phrase used to encrypt sensitive data, `saltPhrase`
 
-Currently, all of the above parameters except `apiKey` and `saltPhrase` need to be set through corresponding methods for each `Request` object that you create.
+Currently, all of the above parameters except `apiKey` and `saltPhrase` have to be set through corresponding methods for each `Request` object that you create.
 
-* `apikey` is passed either as a Java `File` object or `String` object to the `KountRisClient` used to perform communication with the RIS server.
+* `apiKey` is passed either as a Java `File` object or `String` object to the `KountRisClient` used to perform communication with the RIS server.
 * `saltPhrase` must be set as a system variable available through `System.getProperty("kount.salt.phrase");`. You can set it:
   * on the command line like `-Dkount.salt.phrase=saltPhrase`    or
   * through a configuration properties file that your application is going to read and load: `kount.salt.phrase=saltPhrase`
