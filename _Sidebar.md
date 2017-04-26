@@ -16,4 +16,4 @@
 * [[Advanced documentation|Advanced]]
   * [[Request types|Request-types]]
     * [[Request types|Request-types#request-types]]
-    *[[Mandatory Parameters|Request-types#mandatory-parameters]]
+    * [[Mandatory Parameters|Request-types#mandatory-parameters]]
