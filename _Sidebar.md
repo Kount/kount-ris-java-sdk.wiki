@@ -13,3 +13,4 @@
   * [[Configuration prerequisites and requirements|Making-requests-to-the-Kount-RIS#configuration-prerequisites-and-requirements]]
   * [[Creating request objects|Making-requests-to-the-Kount-RIS#creating-request-objects]]
   * [[Explanation of the request|Making-requests-to-the-Kount-RIS#explanation-of-the-request]]
+* [[Advanced documentation|Advanced]]
