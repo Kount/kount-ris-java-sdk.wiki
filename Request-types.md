@@ -22,23 +22,23 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 
 ### Mandatory parameters
 
-| Parameter name | Setter | `Q` | `P` | `W` | `J` | `U` | `X` |
-|:--------------:|:-------|:---:|:---:|:---:|:---:|:---:|:---:|
-| `MODE`         |        |     |     |     |     |     |     | 
-| `VERS`         |        |     |     |     |     |     |     |
-| `MERC`         |        |     |     |     |     |     |     |
-| `SITE`         |        |     |     |     |     |     |     |
-| `SESS`         |        |     |     |     |     |     |     |
-| `CURR`         |        |     |     |     |     |     |     |
-| `TOTL`         |        |     |     |     |     |     |     |
-| `CUSTOMER_ID`  |        |     |     |     |     |     |     |
-| `PTYP`         |        |     |     |     |     |     |     |
-| `IPAD`         |        |     |     |     |     |     |     |
-| `MACK`         |        |     |     |     |     |     |     |
-| `TRAN`         |        |     |     |     |     |     |     |
-| `PROD_TYPE`    |        |     |     |     |     |     |     |
-| `PROD_ITEM`    |        |     |     |     |     |     |     |
-| `PROD_QUANT`   |        |     |     |     |     |     |     |
-| `PROD_PRICE`   |        |     |     |     |     |     |     |
-| `ANID`         |        |     |     |     |     |     |     |
+| Parameter name | Setter                      | `Q` | `P` | `W` | `J` | `U` | `X` |
+|:--------------:|:----------------------------|:---:|:---:|:---:|:---:|:---:|:---:|
+| `MODE`         | `setMode`                   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
+| `VERS`         | `setVersion`                |     |     |     |     |     |     |     |
+| `MERC`         | `setMerchantId`             |     |     |     |     |     |     |
+| `SITE`         | `setWebsite`                |     |     |     |     |     |     |
+| `SESS`         | `setSessionId`              |     |     |     |     |     |     |
+| `CURR`         | `setCurrency`               |     |     |     |     |     |     |
+| `TOTL`         | `setTotl`                   |     |     |     |     |     |     |
+| `CUSTOMER_ID`  | `setKcCustomerId`           |     |     |     |     |     |     |
+| `PTYP`         |                             |     |     |     |     |     |     |
+| `IPAD`         | `setIpAddress`              |     |     |     |     |     |     |
+| `MACK`         | `setMerchantAcknowledgment` |     |     |     |     |     |     |
+| `TRAN`         | `setTransactionId`          |     |     |     |     |     |     |
+| `PROD_TYPE`    |                             |     |     |     |     |     |     |
+| `PROD_ITEM`    |                             |     |     |     |     |     |     |
+| `PROD_QUANT`   |                             |     |     |     |     |     |     |
+| `PROD_PRICE`   |                             |     |     |     |     |     |     |
+| `ANID`         | `setAnid`                   |     |     |     |     |     |     |
 ---
