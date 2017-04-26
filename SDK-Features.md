@@ -15,4 +15,4 @@ The Kount RIS Java SDK provides means for validation of most of the request para
 The SDK utilizes specific hashing methods to encrypt and transmit sensitive client data like credit card and gift card numbers.
 
 ---
-Next step: [[Downloading the SDK|Downloading-the-Kount-RIS-Java-SDK]]
+Next step: [[SDK Requirements|Requirements]]
