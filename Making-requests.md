@@ -70,7 +70,10 @@ Let's create a sample `Inquiry` object and then send it to the RIS service.
 		i.setCart(Collections.singletonList(cartItem));
 	}
 ```
-Quick description what's going on:
+
+### Explanation of the request
+
+Here is a short description of what's going on during request creation, following the numbered comments in code
 
 `1`: Creating the communication client, requires the RIS service url and a path to the provided API key file. The API key is set as request header for the network request.  
 `2`: Setting the request mode. As mentioned previously, there are several request modes and `InquiryMode.INITIAL_INQUIRY` is the most used one. Please check the [[Advanced|Advanced]] page for more information on request modes.  
