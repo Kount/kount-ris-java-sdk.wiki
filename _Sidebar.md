@@ -13,6 +13,7 @@
   * [[Configuration prerequisites and requirements|Making-requests-to-the-Kount-RIS#configuration-prerequisites-and-requirements]]
   * [[Creating request objects|Making-requests-to-the-Kount-RIS#creating-request-objects]]
   * [[Explanation of the request|Making-requests-to-the-Kount-RIS#explanation-of-the-request]]
+* [[Response description]]
 * [[Advanced documentation|Advanced]]
   * [[Requests and their parameters|Request-types-and-Parameters]]
     * [[Request types|Request-types-and-Parameters#request-types]]
