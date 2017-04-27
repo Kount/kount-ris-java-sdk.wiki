@@ -1,14 +1,11 @@
-Getting started
----------------
+#### Getting started
 * [[Home|Home]]
   * [[Learn the Basics|Home#learn-the-basics]]
   * [[Advanced|Home#advanced]]
   * [[Update log|Home#update-log]]
   * [[Quick links|Home#quick-links]]
   * [[Other Kount RIS SDK implementations|Home#other-kount-ris-sdk-implementations]]
-
-Wiki
-----
+#### Wiki
 * [[SDK Features|SDK-Features]]
 * [[Requirements|Requirements]]
 * [[Downloading the Kount RIS Java SDK|Downloading-the-Kount-RIS-Java-SDK]]
