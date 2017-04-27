@@ -40,7 +40,7 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `PROD_ITEM`    | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
 | `PROD_QUANT`   | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
 | `PROD_PRICE`   | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
-| `ANID`         | `setAnid`                   |                    | :white_check_mark: |                    |                    |                    |                    |
+| `ANID`         | `setAnid`            |                    | :white_check_mark: |                    |                    |                    |                    ||
 
-:warning: Parameters marked with this warning sign are the shopping cart parameters. They are bulk-set by the `Inquiry.setCart(Collection<CartItem> cart)` method. If shopping cart contains more than one entry, values for each parameter are transformed to single concatenated strings and then set to the corresponding parameter.
+This is sample text
 ---
