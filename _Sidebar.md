@@ -23,6 +23,8 @@
     * [[Optional Parameters|Request-types-and-Parameters#optional-parameters]]
     * [[User-defined Fields|Request-types-and-Parameters#user-defined-fields]]
   * [[Kount Data Collector|Data-Collector]]
+    * [[Description|Data-Collector#feature-description]]
+    * [[Data Collector Requirements|Data-Collector#requirements]]
   * [[Session-related Parameters|Session-related-Parameters]]
   * [[List of supported payment types|Payment-types]]
   * [[Troubleshooting]]
