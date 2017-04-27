@@ -17,4 +17,5 @@
   * [[Requests and their parameters|Request-types-and-Parameters]]
     * [[Request types|Request-types-and-Parameters#request-types]]
     * [[Mandatory Parameters|Request-types-and-Parameters#mandatory-parameters]]
-    * [[Mandatory Parameters|Request-types-and-Parameters#optional-parameters]]
+    * [[Optional Parameters|Request-types-and-Parameters#optional-parameters]]
+    * [[User-defined Fields|Request-types-and-Parameters#user-defined-fields]]
