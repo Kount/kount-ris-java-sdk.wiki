@@ -36,9 +36,9 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `IPAD`         | `setIpAddress`              | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |
 | `MACK`         | `setMerchantAcknowledgment` | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: |
 | `TRAN`         | `setTransactionId`          |                    |                    |                    |                    | :white_check_mark: | :white_check_mark: |
-| `PROD_TYPE`    |                             |                    |                    |                    |                    |                    |                    |
-| `PROD_ITEM`    |                             |                    |                    |                    |                    |                    |                    |
-| `PROD_QUANT`   |                             |                    |                    |                    |                    |                    |                    |
-| `PROD_PRICE`   |                             |                    |                    |                    |                    |                    |                    |
+| `PROD_TYPE`    | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
+| `PROD_ITEM`    | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
+| `PROD_QUANT`   | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
+| `PROD_PRICE`   | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
 | `ANID`         | `setAnid`                   |                    | :white_check_mark: |                    |                    |                    |                    |
 ---
