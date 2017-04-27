@@ -22,3 +22,4 @@
     * [[User-defined Fields|Request-types-and-Parameters#user-defined-fields]]
   * [[Session-related Parameters|Session-related-Parameters]]
   * [[List of supported payment types|Payment-types]]
+  * [[Troubleshooting]]
