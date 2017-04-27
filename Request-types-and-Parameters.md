@@ -44,4 +44,11 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 
 > :warning: Parameters marked with this warning sign are the shopping cart parameters. They are bulk-set by the `Inquiry.setCart(Collection<CartItem> cart)` method. If shopping cart contains more than one entry, values for each parameter are transformed to single concatenated strings and then set to the corresponding parameter.
 
+### Optional parameters
+
+The Kount RIS Java SDK provides a huge number of optional request parameters to increase precision when making a decision about a given purchase / order.
+
+Only the most interesting parameters will be mentioned here. A comprehensive listing of all SDK-set parameters can be found on the javadoc pages for `Request`, `Inquiry`, and `Update` classes.
+
+
 ---
