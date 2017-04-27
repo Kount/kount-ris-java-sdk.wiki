@@ -80,4 +80,5 @@ Here is a short description of what's going on during request creation, followin
 `5`: The total purchase amount represented in the lowest possible currency denomination (_example: cents for US Dollars_)
 
 ---
+Next step: Get to know what Kount RIS is returning at the [[Response description]] section
 Next step: Check the [[Advanced|Advanced]] wiki page for detailed information on request parameters and SDK usage.
