@@ -1,4 +1,4 @@
-_Quick link_: [[Data Collector FAQ and Troubleshooting|DC-FAQ-Troubleshooting]]
+_Quick link_: [[Data Collector FAQ and Troubleshooting|Data-Collector-FAQ-and-Troubleshooting]]
 
 ### Feature description
 
@@ -29,7 +29,7 @@ The following sequence describes the Data Collector process:
 
 ### Sample code
 
-Although a bit ancient (.jsp lol), the following code example demonstrates how to code for the data collector. Additional details can be found in the [[Data Collector FAQ and Troubleshooting|DC-FAQ-Troubleshooting]] page.
+Although a bit ancient (.jsp lol), the following code example demonstrates how to code for the data collector. Additional details can be found in the [[Data Collector FAQ and Troubleshooting|Data-Collector-FAQ-and-Troubleshooting]] page.
  
 > :warning: All of the code presented here is for example purposes only. Any production implementation performed by the customer should follow all internal code quality standards of the customer’s organization including security review.
 
