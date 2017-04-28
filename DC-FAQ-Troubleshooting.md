@@ -1,3 +1,11 @@
+_Quick links_
+* [[General Questions|#general]]
+* [[Iframe|#iframe]]
+* [[Session Identifier|#session-identifier]]
+* [[Image|#image]]
+* [[Troubleshooting|#troubleshooting]]
+  
+
 #### General:
 
 **Q:** Where do I get the Merchant ID?  
@@ -76,6 +84,7 @@ obfuscates the communication between Kount and the customer.
  
 **Q:** Do you have an example of an image?  
     Yes, it can be provided upon request. Please contact your Client Success Manager for further details. See example below (Secure Payments):  
+  
 ![secure-payments](images/secure-payments.png)
 
 #### Troubleshooting
