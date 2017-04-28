@@ -21,6 +21,8 @@
   * [[Kount Data Collector|Data-Collector]]
     * [[Description|Data-Collector#feature-description]]
     * [[Data Collector Requirements|Data-Collector#requirements]]
+    * [[Sample Code|Data-Collector#sample-code]]
+    * [[Phone Order Submissions|Data-Collector#phone-to-web-order-submissions]]
   * [[Session-related Parameters|Session-related-Parameters]]
   * [[List of supported payment types|Payment-types]]
   * [[Troubleshooting]]
