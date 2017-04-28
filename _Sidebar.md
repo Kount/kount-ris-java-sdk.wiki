@@ -1,11 +1,5 @@
 #### Getting started
 * [[Home|Home]]
-  * [[Learn the Basics|Home#learn-the-basics]]
-  * [[Advanced|Home#advanced]]
-  * [[Update log|Home#update-log]]
-  * [[Quick links|Home#quick-links]]
-  * [[Other Kount RIS SDK implementations|Home#other-kount-ris-sdk-implementations]]
-#### Wiki
 * [[SDK Features|SDK-Features]]
 * [[Requirements|Requirements]]
 * [[Downloading the Kount RIS Java SDK|Downloading-the-Kount-RIS-Java-SDK]]
@@ -16,6 +10,8 @@
   * [[Creating request objects|Making-requests-to-the-Kount-RIS#creating-request-objects]]
   * [[Explanation of the request|Making-requests-to-the-Kount-RIS#explanation-of-the-request]]
 * [[Response description]]
+
+#### Going deeper
 * [[Advanced documentation|Advanced]]
   * [[Requests and their parameters|Request-types-and-Parameters]]
     * [[Request types|Request-types-and-Parameters#request-types]]
