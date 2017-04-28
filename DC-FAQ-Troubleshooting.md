@@ -75,7 +75,7 @@ obfuscates the communication between Kount and the customer.
     If a customer were to inspect the source of the page there should be no indication of interaction from Kount. To alleviate the possibility of a merchant’s customer questioning the interaction between Kount and the merchant do not include any reference to Kount in the file name.
  
 **Q:** Do you have an example of an image?  
-    Yes, it can be provided upon request. Please contact your Client Success Manager for further details. See example below (Secure Payments):
+    Yes, it can be provided upon request. Please contact your Client Success Manager for further details. See example below (Secure Payments):  
 ![secure-payments](images/secure-payments.png)
 
 #### Troubleshooting
