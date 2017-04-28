@@ -1,3 +1,4 @@
+![kount-logo](images/kount-logo.png)
 **Welcome to the Kount RIS Java SDK wiki!**
 
 On these pages, we present in simple steps the installation, configuration and usage of the SDK.
