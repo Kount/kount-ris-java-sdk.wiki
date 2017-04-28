@@ -23,7 +23,7 @@
     * [[Data Collector Requirements|Data-Collector#requirements]]
     * [[Sample Code|Data-Collector#sample-code]]
     * [[Phone Order Submissions|Data-Collector#phone-to-web-order-submissions]]
-    * [[Data Collector FAQ and Troubleshooting|DC-FAQ-Troubleshooting]]
+    * [[Data Collector FAQ and Troubleshooting|Data-Collector-FAQ-and-Troubleshooting]]
   * [[Session-related Parameters|Session-related-Parameters]]
   * [[List of supported payment types|Payment-types]]
   * [[Troubleshooting]]
