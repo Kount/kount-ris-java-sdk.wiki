@@ -1,9 +1,9 @@
 _Quick links_
-* [[General Questions|#general]]
-* [[Iframe|#iframe]]
-* [[Session Identifier|#session-identifier]]
-* [[Image|#image]]
-* [[Troubleshooting|#troubleshooting]]
+* [[General Questions|Data-Collector-FAQ-and-Troubleshooting#general]]
+* [[Iframe|Data-Collector-FAQ-and-Troubleshooting#iframe]]
+* [[Session Identifier|Data-Collector-FAQ-and-Troubleshooting#session-identifier]]
+* [[Image|Data-Collector-FAQ-and-Troubleshooting#image]]
+* [[Troubleshooting|Data-Collector-FAQ-and-Troubleshooting#troubleshooting]]
   
 
 #### General:
