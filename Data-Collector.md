@@ -1,3 +1,5 @@
+_Quick link_: [[Data Collector FAQ and Troubleshooting|DC-FAQ-Troubleshooting]]
+
 ### Feature description
 
 The Data Collector process can be used to obtain data related to the device initiating the customer transaction. This process is transparent to the customer and sub second. The data collected is used in conjunction with the RIS data.
@@ -27,7 +29,7 @@ The following sequence describes the Data Collector process:
 
 ### Sample code
 
-Although a bit ancient (.jsp lol), the following code example demonstrates how to code for the data collector. Additional details can be found in the FAQ and Troubleshooting section. **TODO**
+Although a bit ancient (.jsp lol), the following code example demonstrates how to code for the data collector. Additional details can be found in the [[Data Collector FAQ and Troubleshooting page|DC-FAQ-Troubleshooting]].
  
 > :warning: All of the code presented here is for example purposes only. Any production implementation performed by the customer should follow all internal code quality standards of the customer’s organization including security review.
 
