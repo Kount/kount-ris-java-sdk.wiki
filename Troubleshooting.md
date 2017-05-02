@@ -67,8 +67,7 @@ Here's a list of all used RIS warning and error codes.
 | 502 | `UNAUTH_MERC`| Invalid Merchant ID has been entered |
 | 601 | `SYS_ERR`   | Unspecified system error - Contact Merchant Services |
 | 602 | `SYS_NOPROCESS`| Kount will not process particular transaction |
-| 701 | `NO_HDR`        | No header found with `merchantId = [XXXXX]`, `sessionId =
- [htot2kk5khpamo45f777q455]`, `trans=[122347]` This error occurs when a RIS request goes to the database and there is no data available in the reply. The Update post had an invalid transaction ID#. Check all required fields for update post and confirm they are being passed correctly.|
+| 701 | `NO_HDR`    | No header found with `merchantId = [XXXXX]`, `sessionId = [htot2kk5khpamo45f777q455]`, `trans=[122347]` This error occurs when a RIS request goes to the database and there is no data available in the reply. The Update post had an invalid transaction ID#. Check all required fields for update post and confirm they are being passed correctly. |
 
 * **Missing**: When this designation appears, the customer has failed to complete a required field.
 * **Bad**: When this designation appears, some data was sent but failed to meet specifications. This could also be explained as malformed data or bad code that did not meet specifications, such as `AVS = W` instead of `AVS = M`.
