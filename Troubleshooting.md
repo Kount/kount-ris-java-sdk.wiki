@@ -2,8 +2,7 @@ An important use of the RIS response is the ability to verify if the decision-ma
 
 Here's a list of all used RIS warning and error codes.
 
-RIS Warning and Error Codes
----------------------------
+##### RIS Warning and Error Codes
 
 | RIS Response Keys | Warning/Error Label      | Brief Description                                                     |
 |:-------------|:-------------------------|:----------------------------------------------------------------------|
