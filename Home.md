@@ -35,7 +35,8 @@ More detailed documentation about the SDK API as well as a couple of interesting
     * Added support for API keys.  You can now use an API key instead of a certificate.  API keys are typically much easier to integrate and maintain.
 
 ## Quick links
-**TODO**
+* [Kount RIS SDK Javadoc|https://kount.github.io/kount-ris-java-sdk/javadoc]
+* [Integration tests|https://github.com/Kount/kount-ris-java-sdk]
 
 ## Other Kount RIS SDK implementations
 Kount gives developers the ability to use the SDK on various platforms and different programming languages. Currently, alongside Java, .NET and PHP are supported.
