@@ -28,7 +28,6 @@ Response:
     ERRO=601
 ```
 * Example 2:
-
 You want to pass in a request that will result in a Kount Score of `42`, an Auto Decision of `Decline` and a `GEOX` of `Nigeria`.
  
 Request:
