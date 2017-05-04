@@ -1,10 +1,12 @@
-The Kount RIS Java SDK comes with a suite of integration tests, covering the various request modes and service behavior. Some of the internal SDK functionality is also covered by those test cases.
+The Kount RIS Java SDK comes with a suite of integration tests, covering the various request modes and service behavior. Some of the internal SDK functionality is also covered by those test cases.  
 
 Each Kount client, upon negotiating an NDA, is going to receive the following configuration data:
 * RIS server URL
 * Merchant ID
 * API key
 * SALT phrase used in encrypting sensitive data.
+
+### Setting SALT phrase
 
 In order to run the set of integration tests, it is required to correctly configure the SALT phrase as a system variable for the compile/build process. We've provided two options to configure it locally:
 * editing the `sdk-integration-tests/pom.xml`. This option is suitable for multiple tests running (although this could be considered as DDoS attack by the RIS server and therefore ignored). Uncomment the following lines in the `pom.xml`:
@@ -30,3 +32,12 @@ In order to run the set of integration tests, it is required to correctly config
 `mvn -U clean install -DargLine="-Dkount.ris.salt='merchant salt phrase here'"`
 
 If everything is configured correctly, the Maven command end message should say `Success`.
+
+### Basic Connectivity Test
+
+Within the test suite, there's a test class named `com.kount.ris.BasicConnectivityTest`. Inside, there are two test cases, expecting predefined results (check the [[Predictive Response|Predictive-Response]] section). This class can easily be edited with your personal merchant data in order to test correct connectivity to the RIS server.  
+Fields that need to be modified are:
+* MERCHANT_ID
+* SERVICE_URL
+* the location of the API key (best set as a resource file)
+The SALT phrase for encrypting sensitive data is set as described [[above|#setting-salt-phrase]].
