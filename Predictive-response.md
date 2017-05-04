@@ -12,7 +12,7 @@ required RIS keys.
 The basic syntax is: `UDF[~K!_label]="foo"`
 `~K!_` is the prefix, `label` is the desired field for which you want a response, such as `SCOR` or `ERRO`, and after the equal sign (`=`), enter the specific value you want returned. The `~K!_` prefix is required to trigger the UDF to become a predictive response field.
  
-* Example:
+* Example 1:
 You want to send in a request that will result in a Kount Score of `18`, an Auto Decision of `E`, and a `601 System Error` code.
  
 Request:
@@ -27,3 +27,21 @@ Response:
     AUTO=E
     ERRO=601
 ```
+* Example 2:
+
+You want to pass in a request that will result in a Kount Score of `42`, an Auto Decision of `Decline` and a `GEOX` of `Nigeria`.
+ 
+Request:
+```
+    UDF[~K!_SCOR]=42
+    UDF[~K!_AUTO]=D
+    UDF[~K!_GEOX]=NG
+```
+Response:
+```
+    SCOR=42
+    AUTO=D
+    GEOX=NG
+```
+
+You can use UDF overrides to pass in an unlimited number of mock requests but all of the fields you pass in that are not overrides must be valid. In the response, all of the other elements, besides the UDF overrides will be the default values, including `MODE` and `MERC`.
