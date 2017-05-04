@@ -82,3 +82,4 @@ Here is a short description of what's going on during request creation, followin
 ---
 Next step: Get to know what Kount RIS is returning at the [[Response description]] section.  
 Next step: Check the [[Advanced|Advanced]] wiki page for detailed information on request parameters and SDK usage.
+Next step: Examine the [SDK integration tests|SDK-Integration-Tests] for more examples and insight on configuration
