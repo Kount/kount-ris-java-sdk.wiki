@@ -1,1 +1,32 @@
-TODO TODO
+The Kount RIS Java SDK comes with a suite of integration tests, covering the various request modes and service behavior. Some of the internal SDK functionality is also covered by those test cases.
+
+Each Kount client, upon negotiating an NDA, is going to receive the following configuration data:
+* RIS server URL
+* Merchant ID
+* API key
+* SALT phrase used in encrypting sensitive data.
+
+In order to run the set of integration tests, it is required to correctly configure the SALT phrase as a system variable for the compile/build process. We've provided two options to configure it locally:
+* editing the `sdk-integration-tests/pom.xml`. This option is suitable for multiple tests running (although this could be considered as DDoS attack by the RIS server and therefore ignored). Uncomment the following lines in the `pom.xml`:
+  * `<!--salt.phrase>merchant salt phrase here</salt.phrase-->`
+  *  
+```xml
+   <!--build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>2.20</version>
+        <configuration>
+          <systemPropertyVariables>
+            <kount.ris.salt>${salt.phrase}</kount.ris.salt>
+          </systemPropertyVariables>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build-->
+```
+  * add extra parameters to the Maven command line when running (OK for one-time test)
+`mvn -U clean install -DargLine="-Dkount.ris.salt='merchant salt phrase here'"
+
+If everything is configured correctly, the Maven command end message should say `Success`.
