@@ -10,6 +10,7 @@
   * [[Creating request objects|Making-requests-to-the-Kount-RIS#creating-request-objects]]
   * [[Explanation of the request|Making-requests-to-the-Kount-RIS#explanation-of-the-request]]
 * [[Response description]]
+* [[SDK Integration Tests|SDK-Integration-Tests]]
 
 #### Going deeper
 * [[Advanced documentation|Advanced]]
