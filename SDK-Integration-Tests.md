@@ -40,4 +40,5 @@ Fields that need to be modified are:
 * MERCHANT_ID
 * SERVICE_URL
 * the location of the API key (best set as a resource file)
+
 The SALT phrase for encrypting sensitive data is set as described [[above|SDK-Integration-Tests#setting-salt-phrase]].
