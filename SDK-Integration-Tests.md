@@ -26,7 +26,7 @@ In order to run the set of integration tests, it is required to correctly config
     </plugins>
   </build-->
 ```
-  * add extra parameters to the Maven command line when running (OK for one-time test)
-`mvn -U clean install -DargLine="-Dkount.ris.salt='merchant salt phrase here'"
+  * add extra parameters to the Maven command line when running (OK for one-time test)  
+`mvn -U clean install -DargLine="-Dkount.ris.salt='merchant salt phrase here'"`
 
 If everything is configured correctly, the Maven command end message should say `Success`.
