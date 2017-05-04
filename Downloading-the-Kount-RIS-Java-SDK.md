@@ -32,5 +32,8 @@ Kount allows developers to download and build the SDK library from the [[Java SD
   * can be added directly to a project as a dependency
   * can be deployed to your local Maven repository and referred by the pom snippet provided in the [[Maven dependency|Downloading-the-Kount-RIS-Java-SDK#maven-dependency]] section
 
+### Important
+:warning: Running the `mvn clean package` command would only build the SDK. The dependency tests contained in this distribution will fail without proper configuration. Check the [[SDK integration tests|SDK-Integration-Tests]] section for explanation and insight on the running procedure. Contact the Kount Team for information about obtaining the required configuration data. You can still use the dependency jar built as a first module of the Maven project.
+
 ---
 Next step: [[Making a request to the Kount RIS|Making-requests-to-the-Kount-RIS]]
