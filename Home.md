@@ -10,6 +10,7 @@ More detailed documentation about the SDK API as well as a couple of interesting
 * [[Requirements|Requirements]]
 * [[Downloading the SDK|Downloading-the-Kount-RIS-Java-SDK]]
 * [[Your first RIS Request|Making-requests-to-the-Kount-RIS]]
+* [[Connection Troubleshooting|Connection-troubleshooting]]
 
 ## Advanced
 * [[Advanced features and parameter documentation|Advanced]]
