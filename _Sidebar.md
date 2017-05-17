@@ -11,6 +11,7 @@
   * [[Explanation of the request|Making-requests-to-the-Kount-RIS#explanation-of-the-request]]
 * [[Response description]]
 * [[SDK Integration Tests|SDK-Integration-Tests]]
+* [[Connection Troubleshooting|Connection-troubleshooting]]
 
 #### Going deeper
 * [[Advanced documentation|Advanced]]
