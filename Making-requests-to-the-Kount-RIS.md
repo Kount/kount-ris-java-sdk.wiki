@@ -10,7 +10,7 @@ Before you make your RIS call, you need to have received (or created) the follow
 Currently, all of the above parameters except `apiKey` and `saltPhrase` have to be set through corresponding methods for each `Request` object that you create.
 
 * `apiKey` is passed either as a Java `File` object or `String` object to the `KountRisClient` used to perform communication with the RIS server.
-* `saltPhrase` must be set as a system variable available through `System.getProperty("kount.salt.phrase");`. You can set it:
+* `saltPhrase` must be set as a system variable available through `System.getProperty("kount.ris.salt");`. You can set it:
   * on the command line like `-Dkount.ris.salt=saltPhrase`    or
   * through a configuration properties file that your application is going to read and load: `kount.ris.salt=saltPhrase`
 
