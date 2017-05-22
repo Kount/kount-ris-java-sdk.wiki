@@ -32,8 +32,7 @@ public void evaluateInquiry() throws Exception {
 	setPurchaseInformation(i);
 
 	KountRisClient client = new KountRisClient(
-		new URL("https://kount.ris/url"), 
-		new File("/path/to/api.key")); // 1
+		new URL("https://kount.ris/url"), new File("/path/to/api.key")); // 1
 
 	Response response = client.process(i);
 
@@ -51,7 +50,7 @@ public void setMerchantInformation(Inquiry i) {
 private void setCustomerInformation(Inquiry i) {
 	i.setSessionId("session-id-max-32-chars"); // 3
 	i.setIpAddress("192.168.32.16"); // 4
-	i.setPayment(new CardPayment("credit-card-number"));
+	i.setPayment(new CardPayment("credit-card-number")); // 5
 
 	i.setCustomerName("Customer Name");
 	i.setEmail("customer.name14@email.com");
@@ -60,7 +59,7 @@ private void setCustomerInformation(Inquiry i) {
 
 private void setPurchaseInformation(Inquiry i) {
 	i.setCurrency("USD");
-	i.setTotal(1000); // 5
+	i.setTotal(1000); // 6
 	CartItem cartItem = new CartItem(
 		"sports", "sport product name", 
 		"sport product description", 2, 500);
@@ -77,7 +76,8 @@ Here is a short description of what's going on during request creation, followin
 `2`: Setting the request mode. As mentioned previously, there are several request modes and `InquiryMode.INITIAL_INQUIRY` is the most used one. Please check the [[Advanced|Advanced]] page for more information on request modes.  
 `3`: Setting a session identifier. This ID should be unique for a 30-day span and is used to track all changes regarding the purchase described in the request. More information on the [[Advanced|Advanced]] page.  
 `4`: IP address of the customer. The merchant can discover it or it can be obtained through the [[Data Collector|Data Collector]] service.  
-`5`: The total purchase amount represented in the lowest possible currency denomination (_example: cents for US Dollars_)
+`5`: Set this to a correct credit number or select another payment method (for test purposes).  
+`6`: The total purchase amount represented in the lowest possible currency denomination (_example: cents for US Dollars_)
 
 ---
 Next step: Get to know what Kount RIS is returning at the [[Response description]] section.  
