@@ -11,8 +11,8 @@ Currently, all of the above parameters except `apiKey` and `saltPhrase` have to 
 
 * `apiKey` is passed either as a Java `File` object or `String` object to the `KountRisClient` used to perform communication with the RIS server.
 * `saltPhrase` must be set as a system variable available through `System.getProperty("kount.salt.phrase");`. You can set it:
-  * on the command line like `-Dkount.salt.phrase=saltPhrase`    or
-  * through a configuration properties file that your application is going to read and load: `kount.salt.phrase=saltPhrase`
+  * on the command line like `-Dkount.ris.salt=saltPhrase`    or
+  * through a configuration properties file that your application is going to read and load: `kount.ris.salt=saltPhrase`
 
 ### Creating request objects
 There are two types of requests that can be performed through the SDK -- `Inquiry` and `Update`. Those have various modes which will be discussed later on.
