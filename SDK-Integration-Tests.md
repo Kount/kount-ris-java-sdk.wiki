@@ -42,3 +42,6 @@ Fields that need to be modified are:
 * the location of the API key (best set as a resource file)
 
 The SALT phrase for encrypting sensitive data is set as described [[above|SDK-Integration-Tests#setting-salt-phrase]].
+
+If you want to run the tests from within the IDE, the SALT phrase needs to be set as a VM argument in the corresponding run configuration.
+`-Dkount.ris.salt="merchant salt phrase here"`
