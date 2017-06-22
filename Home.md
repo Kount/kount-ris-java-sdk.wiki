@@ -17,22 +17,7 @@ More detailed documentation about the SDK API as well as a couple of interesting
 
 ## Update log
 
-* Version `6.5.0`, 05/29/2017
-    * SALT phrase configurable as system variable
-* Version `6.4.2` changes, 04/06/2017
-    * Minor improvements for integration tests logging
-    * Fixed build issue when JDK 1.7 is used
-* Version `6.4.0` changes, 03/30/2017
-    * New requirement for JDK / JRE -- version 1.7 and above 
-    * Secure communication between client and server now using TLS v1.2
-    * Added Apache Maven tools for easier compilation, build, unit and integration tests, javadoc generation, and packaging
-    * General source code improvements and modernization
-    * General javadoc enhancements
-* Version `6.3.1` changes, 05/06/2015
-    * Security Patching
-* Version `6.3.0` changes, 01/20/2015
-    * Added support for additional payment token information (expiration month [MM] and expiration year [YYYY]).  The new field names are: CCMM and CCYY.
-    * Added support for API keys.  You can now use an API key instead of a certificate.  API keys are typically much easier to integrate and maintain.
+Refer to the dedicated [[Release Notes|https://github.com/Kount/kount-ris-java-sdk/blob/master/RELEASE-NOTES.md]] information from the SDK code repository.
 
 ## Quick links
 * [Kount RIS Full Technical Documentation / Reference](https://support.kount.com/@api/deki/files/396/spec_guide.pdf)
