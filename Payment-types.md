@@ -19,10 +19,10 @@ Supported payment types:
 * `SingleEuroPaymentsArea`
 * `SkrillMoneybookersPayment`
 * `SofortPayment`
+* `TokenPayment`
 
 There are also several "system" payment types:
 * `NoPayment`
-* `TokenPayment`
 * `BillMeLaterPayment`
 
 For the latest list of supported payment types as well as their corresponding `PTYP` parameter values, please, check the  [Kount RIS RESTful API Payments page](https://api.test.kount.net/rpc/support/payments.html).
