@@ -17,9 +17,8 @@ More detailed documentation about the SDK API as well as a couple of interesting
 
 ## Update log
 
-* Version `6.5.0-SNAPSHOT`, mm/dd/yyyy
+* Version `6.5.0`, 05/29/2017
     * SALT phrase configurable as system variable
-
 * Version `6.4.2` changes, 04/06/2017
     * Minor improvements for integration tests logging
     * Fixed build issue when JDK 1.7 is used
@@ -36,14 +35,14 @@ More detailed documentation about the SDK API as well as a couple of interesting
     * Added support for API keys.  You can now use an API key instead of a certificate.  API keys are typically much easier to integrate and maintain.
 
 ## Quick links
-* [Kount RIS SDK Javadoc|https://kount.github.io/kount-ris-java-sdk/javadoc]
-* [Integration tests|https://github.com/Kount/kount-ris-java-sdk]
+* [Kount RIS Full Technical Documentation / Reference](https://support.kount.com/@api/deki/files/396/spec_guide.pdf)
+* [Kount RIS SDK Javadoc](https://kount.github.io/kount-ris-java-sdk/javadoc)
+* [Integration tests](https://github.com/Kount/kount-ris-java-sdk/tree/master/sdk-integration-tests)
 
 ## Other Kount RIS SDK implementations
-Kount gives developers the ability to use the SDK on various platforms and different programming languages. Currently, alongside Java, .NET and PHP are supported.
+Kount gives developers the ability to use the SDK on various platforms and different programming languages. Currently, alongside Java, .NET, PHP, and Python are supported.
 * [[.NET source code repository and wiki|https://github.com/Kount/kount-ris-dotnet-sdk]]
 * [[PHP source code repository and wiki|https://github.com/Kount/kount-ris-php-sdk]]
-
-An [[SDK version for Python|https://github.com/Kount/kount-ris-python-sdk]] (2.7 and 3+) is still under development.
+* [[Python source code repository and wiki|https://github.com/Kount/kount-ris-python-sdk]]
 
 ---
