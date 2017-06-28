@@ -26,7 +26,7 @@ Add the `<script>` tag and an `<img>` tag to the web page where you want to trig
 |**merchantId**	| `m`	|six digit Merchant ID number issued by Kount  |
 |**sessionId**	| `s`	|32 character session id; see Session ID Discussion above for more information  |
 
-Below is an example where the Data Collector URL is denoted with {{DATA_COLLECTOR}} and the Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` are set.
+Below is an example where the Data Collector URL is denoted with `DATA_COLLECTOR` and the Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` are set.
 
 ```html 
 <script type='text/javascript' src='https://DATA_COLLECTOR/collect/sdk?m=123456&s=abcdefg12345abababab123456789012'></script>
