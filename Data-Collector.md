@@ -26,21 +26,21 @@ Add the `<script>` tag and an `<img>` tag to the web page where you want to trig
 |**merchantId**	| `m`	|six digit Merchant ID number issued by Kount  |
 |**sessionId**	| `s`	|32 character session id; see Session ID Discussion above for more information  |
 
-Below is an example for the `sandbox02` environment where the Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` are set.
+Below is an example where the Data Collector URL is denoted with {{DATA_COLLECTOR}} and the Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` are set.
 
 ```html 
-<script type=’text/javascript’ src=’https://sandbox02.kaxsdc.com/collect/sdk?m=123456&s=abcdefg12345abababab123456789012’> </script>
-<img src=’https://sandbox02.kaxsdc.com/logo.gif?m=123456&s=abcdefg12345abababab123456789012’ />
+<script type='text/javascript' src='https://DATA_COLLECTOR/collect/sdk?m=123456&s=abcdefg12345abababab123456789012'></script>
+<img src='https://DATA_COLLECTOR/logo.gif?m=123456&s=abcdefg12345abababab123456789012' />
 ```
-> :information_source: The script tag will not affect the UI with its placement. The logo.gif is a 1x1 pixel transparent image served by Kount. This is preset image that is set by Kount within the Data Collection process.
+> :information_source: The `script` tag will not affect the UI with its placement. The `logo.gif` is a 1x1 pixel transparent image served by Kount. This is preset image that is set by Kount within the Data Collection process.
 
 ### Creating the kaxsdc Class (Responsible for Triggering Data Collection)
  
-The Client Collector SDK allows the data collection process to be triggered by any number of events. The default event is page load. These events can be configured by adding the kaxsdc class and `data-event=‘<event>’` to an HTML element. The kaxsdc class is configurable using the Client Collector SDK.
+The Client Collector SDK allows the data collection process to be triggered by any number of events. The default event is page load. These events can be configured by adding the kaxsdc class and `data-event=‘<event>’` to an HTML element. The kaxsdc class is configurable using the Client Collector SDK. 
 
-### Namespace & ka.ClientSDK Object
+### Namespace & `ka.ClientSDK` Object
  
-All `Kount Access JavaScript` is namespaced under the `ka JavaScript` object. To start using the Client Collector SDK, create a new ClientSDK object: `var client=new ka.ClientSDK();`
+All Kount Access JavaScript is namespaced under the `ka` JavaScript object. It is required to have the above `script` tag into your page, it will import the Client Collector SDK. To start using the Client Collector SDK, create a new `ClientSDK` object: `var client = new ka.ClientSDK();`
  
 Available methods in the ka.ClientSDK object:
 
