@@ -1,84 +1,149 @@
-_Quick link_: [[Data Collector FAQ and Troubleshooting|Data-Collector-FAQ-and-Troubleshooting]]
 
-### Feature description
-
-The Data Collector process can be used to obtain data related to the device initiating the customer transaction. This process is transparent to the customer and sub second. The data collected is used in conjunction with the RIS data.
-
-![data-collector](images/data-collector.png)
-
-The following sequence describes the Data Collector process:
-1. Customer browses to merchant order form page containing Data Collector code
-2. Customer browser automatically requests redirect on the Data Collector element
-3. Customer browser is redirected to Kount servers
-4. Kount collects device attributes
-5. Kount directs customer browser to display static image hosted by merchant
-
-### Requirements
-1. Port 443 must be available to post and receive data from Kount.
-2. Merchant adds code to their checkout process.
-    * HTML iframe:
-        * The iframe should be placed on the order form page where the payment method or credit card information is requested, usually near the bottom of the page.
-        * Server side code:
-            * The server side code consists of a logo.htm and logo.gif server side executable scripts.
-            * The path to the server side code must be a fully qualified path.
-        * Code to create a unique session identifier:
-            * When the form page is accessed, a session identifier must be created and stored to be used as the session identifier in the subsequent RIS post from the merchant to Kount. This identifier must be unique for at least 30 days and must be unique for every transaction submitted by each unique customer. If a single session ID were to be used on multiple transactions, those transactions would link together and erroneously affect the persona information and score.
-3. Merchant supplies static image URL to Kount.
-    * The static image can be an image that is currently being displayed on the page or Kount can provide an image if desired.
-    * If the path or image requires change by the merchant subsequent to moving into production, Kount must be notified of the new path or filename to avoid possible failure.
-
-### Sample code
-
-Although a bit ancient (.jsp lol), the following code example demonstrates how to code for the data collector. Additional details can be found in the [[Data Collector FAQ and Troubleshooting|Data-Collector-FAQ-and-Troubleshooting]] page.
+### Data Collector
  
-> :warning: All of the code presented here is for example purposes only. Any production implementation performed by the customer should follow all internal code quality standards of the customer’s organization including security review.
-
-```html
-<!-- 
-  HTML iframe example
-  Requirements – The iframe has a minimum width=1 and height=1
--->
+The *Kount Access Data Collector* runs in the background at a sub second level while the user is logging into the website via a web clients or browser (see section below) or via a mobile app (**iOS or Android**). Here are the standard requirements for any Data Collection event.
  
-<iframe width=1 height=1 frameborder=0 scrolling=no src='https://MERCHANT_URL/logo.htm?m=merchantId&s=sessionId'>
-    <img width=1 height=1 src='https://MERCHANT_URL/logo.gif?m=merchantId&s=sessionId'>
-</iframe>
+> :information_source: The Risk Inquiry Service is designed to be used in conjunction with the Data Collection process. The Data Collection process is passive and provides no information back to a merchant independent of the Access Inquiry Service.
+
+### Session ID Discussion
+ 
+The Session ID is the identifier for the collection event and is specific to the user’s request. You will use the Session ID for subsequent calls to the API service for device information regarding the current user’s interaction.
+ 
+* Data Collector should be run once for each user’s session within the web browser.
+* Session ID field `name = sessionId`
+* Session ID values must be exactly 32 character length and must be alpha-numeric values `(0-9, a-z or A-Z)`. Dashes `(-)` and underscores `(_)` are acceptable.
+* Session IDs must be unique per request. They must be unique forever, they may not be recycled.
+* Script tag parameter `value = s` Example: `s=abcdefg12345abababab123456789012.`
+ 
+### Web Clients or Browser
+ 
+The Data Collector runs on a client’s browser and collects a variety of information that helps uniquely identify the device.
+ 
+Add the `<script>` tag and an `<img>` tag to the web page where you want to trigger the `Data Collection` to occur. 
+
+| Field | Parameter      | Value                                                           |
+|:----------|:-------------------|:----------------------------------------------------------------------------------|
+|**merchantId**	| `m`	|six digit Merchant ID number issued by Kount  |
+|**sessionId**	| `s`	|32 character session id; see Session ID Discussion above for more information  |
+
+Below is an example for the `sandbox02` environment where the Merchant ID field `(m=123456)` and the Session ID field `(s=abcdefg12345abababab123456789012)` are set.
+
+```html 
+<script type=’text/javascript’ src=’https://sandbox02.kaxsdc.com/collect/sdk?m=123456&s=abcdefg12345abababab123456789012’> </script>
+<img src=’https://sandbox02.kaxsdc.com/logo.gif?m=123456&s=abcdefg12345abababab123456789012’ />
+```
+> :information_source: The script tag will not affect the UI with its placement. The logo.gif is a 1x1 pixel transparent image served by Kount. This is preset image that is set by Kount within the Data Collection process.
+
+### Creating the kaxsdc Class (Responsible for Triggering Data Collection)
+ 
+The Client Collector SDK allows the data collection process to be triggered by any number of events. The default event is page load. These events can be configured by adding the kaxsdc class and `data-event=‘<event>’` to an HTML element. The kaxsdc class is configurable using the Client Collector SDK.
+
+### Namespace & ka.ClientSDK Object
+ 
+All `Kount Access JavaScript` is namespaced under the `ka JavaScript` object. To start using the Client Collector SDK, create a new ClientSDK object: `var client=new ka.ClientSDK();`
+ 
+Available methods in the ka.ClientSDK object:
+
+| Method       | Description                                                                                         |
+|:-------------|:----------------------------------------------------------------------------------------------------|
+|**className**	| Sets the class to be used by `autoLoadEvents()`  |
+|**autoLoadEvents()**	| Automatically load events to trigger the data collection process. This will wire all elements with a class equal to the property className that also have a data-event attribute. After the first event fires and the data collection process begins, no further events will have an effect.  |
+|**collectData()**	| Manually initiates the data collection process instead of waiting for an event to be loaded using the autoLoadEvents() method.  |
+|**setupCallback(config)**	| A client programmable callback system that allows the client to execute custom code at certain points in the data collection process. This method allows a merchant to add a callback function to be called at a specified life-cycle hook. A merchant can pass a JavaScript object containing one or more life cycle hooks with a function pointer or an anonymous function to be executed.<br/>List of hooks (in order of firing):<br/><ul><li> `collect-begin` - Triggers when the collection starts.<br/><li> `collect-end` - Triggers when the collection ends.<br/></ul>When executed, the callback function is passed a JavaScript object containing the following properties:<br/><ul><li> `MercSessId` – The merchant provided session.<br/><li>`MerchantId` – The merchant Id.</ul>|
+
+#### Code Example:
+
+ This code will fire an alert when the process reaches the `collect-begin` hook
+
+```html 
+<html>
+   .
+   .
+   .
+   <body class='kaxsdc' data-event='load'>
+      .
+      .
+      .
+      <script type='text/javascript'>
+        var client=new ka.ClientSDK();
+        client.setupCallback(
+            {
+                // fires when collection has finished
+                'collect-end':
+                    function(params) {
+                        // enable login button
+                        loginButton = document.getElementById('login_button');
+                        loginButton.removeAttribute('disabled');
+                        // now user can login and navigate away from the page
+                    },
+                // fires when collection has started
+                'collect-begin':
+                    function(params) {
+                        // add hidden form element to post session id
+                        var loginForm = document.forms['loginForm'];
+                        var input = document.createElement('input');
+                        input.type = 'hidden';
+                        input.name = 'kaId';
+                        input.value = params['MercSessId'];
+                        loginForm.appendChild(input);
+                    }
+            }
+        );
+        // The auto load looks for the default, an element with the 'kaxsdc' class and
+        // data-event equal to a DOM event (load in this case). Data collection begins
+        // when that event fires on that element--immediately in this example
+        client.autoLoadEvents();
+      </script>
+   </body>
+</html>
+```
+#### Alternative Integration Example
+ 
+For maximum efficiency in data collection, initiating data collection when the body loads is best. However, if your use-case demands that data collection is initiated by a different event, then this example may be helpful.
+
+```html 
+<html>
+    <body>
+        <button class='mycustomclass' data-event='click'>Click Me!</button>
+      <script type='text/javascript'>
+        var client=new ka.ClientSDK();
+        // notice the use of the custom class
+        client.className = 'mycustomclass';
+        client.autoLoadEvents();
+      </script>
+    </body>
+</html>
 ```
 
-```java
-// LogoHtm.java
-
-public void doGet (HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-    String merchantId = request.getParameter("m"); // merchant ID
-    String sessionId = request.getParameter("s"); // merchant-generated session ID
-    String url = "https://KOUNT_DATA_COLLECTOR_URL/logo.htm?m=" + merchantId + "&s=" + sessionId;
-    response.setStatus(HttpServletResponse.SC_FOUND);
-    response.sendRedirect(url);
-}
+#### Another Optional Example to use if you would rather not wait, then just call collectData()
+ 
+```html 
+<html>
+    <body>
+      <script type='text/javascript'>
+        var client=new ka.ClientSDK();
+        client.setupCallback(
+            {
+                // fires when collection has finished
+                'collect-end':
+                    function(params) {
+                    location.href = 'http: //example.com/loginpage';
+                    }
+            }
+        );
+        client.collectData();
+      </script>
+    </body>
+</html>
 ```
-```java
-// LogoGif.java
-public void doGet (HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-    String merchantId = request.getParameter("m"); // merchant ID
-    String sessionId = request.getParameter("s"); // merchant-generated session ID
-    String url = "https://KOUNT_DATA_COLLECTOR_URL/logo.htm?m=" + merchantId + "&s=" + sessionId;
-    response.setStatus(HttpServletResponse.SC_FOUND);
-    response.sendRedirect(url);
-}
-```
 
-### Phone-to-Web order submissions
-
-When a merchant submits phone orders via the same web page interface as a customer, the data regarding the merchant’s device is being sent to Kount, not the customer’s device data. This will cause order linking to occur and in time will elevate the score of all orders associated with the persona.
+### SDK for Native Mobile Apps (iOS and Android)
  
-> :warning: Linking will also occur if the browser session ID is used as the transaction session ID and
-multiple orders are submitted from within the same browser session without closing the browser. To
-avoid this type of linking, the browser session ID could be incremented appending the UNIX timestamp,
-choose a different methodology for creating the session ID, or agents must close the browser between
-orders to ensure a new session has been created.
+The implementation of the Client Collector is somewhat different for native Mobile Apps. Kount has a native Mobile SDK for both iOS and Android which is compatible with both the Kount Complete and Kount Access products. By using the native Mobile SDK, along with a Merchant ID, Session ID, and custom URL for posting, native mobile apps can take advantage of the added capabilities from these native SDKs. These native Mobile SDKs collect more data and increase the reliability of more consistent fingerprint across the life of a device.
  
-There are two different methods for receiving phone orders.
+The Data Collector SDK for Android provides a java jar file which can be used to perform Device Collection interaction with Kount for native Android applications.
  
-1. If the customer service agents navigate to a separate order entry page that does not collect iframe data: Call Center/Phone Orders will be posted as a Mode=P; hard code the IP address specifically to 10.0.0.1 and provide the phone number within the ANID field (if no phone number is available, pass 0123456789 hard coded).
-2. If the customer service agents navigate to the same page as the customer (iframe data is collected): don't perform the redirect to the Kount Data Collector service, just post Call Center Orders as a Mode=Q; hard code the IP address specifically to 10.0.0.1.
+* For Android implementations see the [[Android SDK Guide|http://kount.github.io/mobile-client/android.html]]
+* For iOS implementation see the [[iOS SDK Guide|http://kount.github.io/mobile-client/ios.html]]
  
-In any of the above circumstances, if the email address is not provided to the agents, the agents will need to input noemail@Kount.com as the email address in order to prevent linking.
+> :information_source: The Access Inquiry Service is designed to be used in conjunction with the Data Collection process. The Data Collection process is passive and provides no information back to a merchant independent of the Access Inquiry Service.
