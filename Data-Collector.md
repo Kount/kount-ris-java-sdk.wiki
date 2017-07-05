@@ -145,5 +145,3 @@ The Data Collector SDK for Android provides a java jar file which can be used to
  
 * For Android implementations see the [[Android SDK Guide|http://kount.github.io/mobile-client/android.html]]
 * For iOS implementation see the [[iOS SDK Guide|http://kount.github.io/mobile-client/ios.html]]
- 
-> :information_source: The Access Inquiry Service is designed to be used in conjunction with the Data Collection process. The Data Collection process is passive and provides no information back to a merchant independent of the Access Inquiry Service.
