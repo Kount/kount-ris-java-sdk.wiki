@@ -5,6 +5,9 @@ On these pages, we present in simple steps the installation, configuration and u
 
 More detailed documentation about the SDK API as well as a couple of interesting examples can be found at the Kount RIS Java SDK Page @ github pages.
 
+## Important Prerequisite
+For a complete Kount integration you should include the Device Data Collector as well as the RIS post.  It's recommended that you code for the Device Data Collector first.  More information can be found [here](https://support.kount.com/@api/deki/files/396/spec_guide.pdf) on pages 4-16. 
+
 ## Learn the Basics
 * [[SDK Features|SDK Features]]
 * [[Requirements|Requirements]]
