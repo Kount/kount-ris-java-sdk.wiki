@@ -26,7 +26,7 @@
     * [[Data Collector Requirements|Kount-Data-Collector#requirements]]
     * [[Sample Code|Kount-Data-Collector#sample-code]]
     * [[Phone Order Submissions|Kount-Data-Collector#phone-to-web-order-submissions]]
-    * [[Data Collector FAQ and Troubleshooting|Kount-Data-Collector-FAQ-and-Troubleshooting]]
+    * [[Data Collector FAQ and Troubleshooting|Data-Collector-FAQ-and-Troubleshooting]]
   * [[Session-related Parameters|Session-related-Parameters]]
   * [[Predictive Response|Predictive-response]]
   * [[List of supported payment types|Payment-types]]
