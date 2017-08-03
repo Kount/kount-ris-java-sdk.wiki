@@ -2,7 +2,7 @@ After a merchant has posted RIS information to Kount, a key-value pair string wi
  
 An important use of the RIS response is the ability to view any warnings or errors that were made during the RIS post from the merchant. All warnings will be displayed in the response and if errors do occur the RIS response will be returned with a `MODE = E`. More information on warnings and errors can be found at the [[Troubleshooting]] section.
 
-If Kount [[Data Collector]] was used to collect customer information, the `KAPT` field can be checked to determine if this process was successful. `KAPT = Y` means successful, `KAPT = N` means the process was unsuccessful. 
+If [[Kount Data Collector]] was used to collect customer information, the `KAPT` field can be checked to determine if this process was successful. `KAPT = Y` means successful, `KAPT = N` means the process was unsuccessful. 
 
 ---
 Next step: Check the [[Advanced|Advanced]] wiki page for detailed information on request parameters and SDK usage.
