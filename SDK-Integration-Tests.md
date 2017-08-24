@@ -4,13 +4,13 @@ Each Kount client, upon negotiating an NDA, is going to receive the following co
 * RIS server URL
 * Merchant ID
 * API key
-* SALT phrase used in encrypting sensitive data.
+* Configuration key used within the SDK
 
-### Setting SALT phrase
+### Setting configuration key
 
-In order to run the set of integration tests, it is required to correctly configure the SALT phrase as a system variable for the compile/build process. We've provided two options to configure it locally:
+In order to run the set of integration tests, it is required to correctly configure the key as a system variable for the compile/build process. We've provided two options to configure it locally:
 * editing the `sdk-integration-tests/pom.xml`. This option is suitable for multiple tests running (although this could be considered as DDoS attack by the RIS server and therefore ignored). Uncomment the following lines in the `pom.xml`:
-  * `<!--salt.phrase>merchant salt phrase here</salt.phrase-->`
+  * `<!--config.key>configuration key here</config.key-->`
   *  
 ```xml
    <!--build>
@@ -21,7 +21,7 @@ In order to run the set of integration tests, it is required to correctly config
         <version>2.20</version>
         <configuration>
           <systemPropertyVariables>
-            <kount.ris.salt>${salt.phrase}</kount.ris.salt>
+            <kount.config.key>${config.key}</kount.config.key>
           </systemPropertyVariables>
         </configuration>
       </plugin>
@@ -29,9 +29,11 @@ In order to run the set of integration tests, it is required to correctly config
   </build-->
 ```
   * add extra parameters to the Maven command line when running (OK for one-time test)  
-`mvn -U clean install -DargLine="-Dkount.ris.salt='merchant salt phrase here'"`
+`mvn -U clean install -DargLine="-Dkount.config.key='configuration key here'"`
 
 If everything is configured correctly, the Maven command end message should say `Success`.
+
+:warning: If characters like `"`, `\``, or `'` are present in the configuration key value, those need to be escaped on the command line.
 
 ### Basic Connectivity Test
 
@@ -41,9 +43,10 @@ Fields that need to be modified are:
 * SERVICE_URL
 * the location of the API key (best set as a resource file)
 
-The SALT phrase for encrypting sensitive data is set as described [[above|SDK-Integration-Tests#setting-salt-phrase]].
+The configuration key value is set as described [[above|SDK-Integration-Tests#setting-configuration-key]].
 
-If you want to run the tests from within the IDE, the SALT phrase needs to be set as a VM argument in the corresponding run configuration.
+If you want to run the tests from within the IDE, the configuration key needs to be set as a VM argument in the corresponding run configuration.
 ```
--Dkount.ris.salt="merchant salt phrase here"
+-Dkount.config.key="configuration key here"
 ```
+

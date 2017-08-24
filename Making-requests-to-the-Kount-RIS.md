@@ -5,14 +5,16 @@ Before you make your RIS call, you need to have received (or created) the follow
 * Site ID, `SITE_ID`
 * URL for (test) RIS calls
 * API key, a JWT key used for authentication, `apiKey`
-* Hashing SALT phrase used to encrypt sensitive data, `saltPhrase`
+* An additional configuration key used within the SDK, `configKey`
 
-Currently, all of the above parameters except `apiKey` and `saltPhrase` have to be set through corresponding methods for each `Request` object that you create.
+Currently, all of the above parameters except `apiKey` and `configKey` have to be set through corresponding methods for each `Request` object that you create.
 
 * `apiKey` is passed either as a Java `File` object or `String` object to the `KountRisClient` used to perform communication with the RIS server.
-* `saltPhrase` must be set as a system variable available through `System.getProperty("kount.ris.salt");`. You can set it:
-  * on the command line like `-Dkount.ris.salt=saltPhrase`    or
-  * through a configuration properties file that your application is going to read and load: `kount.ris.salt=saltPhrase`
+* `configKey` must be set as a system variable available through `System.getProperty("kount.config.key");`. You can set it:
+  * on the command line like `-Dkount.config.key=configKey`    or
+  * through a configuration properties file that your application is going to read and load: `kount.config.key=configKey`
+
+:warning: If characters like `"`, `\``, or `'` are present in the configuration key value, those need to be escaped on the command line.
 
 ### Creating request objects
 There are two types of requests that can be performed through the SDK -- `Inquiry` and `Update`. Those have various modes which will be discussed later on.
