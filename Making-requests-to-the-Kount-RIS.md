@@ -14,7 +14,7 @@ Currently, all of the above parameters except `apiKey` and `configKey` have to b
   * on the command line like `-Dkount.config.key=configKey`    or
   * through a configuration properties file that your application is going to read and load: `kount.config.key=configKey`
 
-:warning: If characters like `"`, `\``, or `'` are present in the configuration key value, those need to be escaped on the command line.
+:warning: If characters like `"`, `\`, or `'` are present in the configuration key value, those need to be escaped on the command line.
 
 ### Creating request objects
 There are two types of requests that can be performed through the SDK -- `Inquiry` and `Update`. Those have various modes which will be discussed later on.
