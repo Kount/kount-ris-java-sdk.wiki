@@ -1,8 +1,7 @@
 _Quick links_
 * [[General Questions|Data-Collector-FAQ-and-Troubleshooting#general]]
-* [[Iframe|Data-Collector-FAQ-and-Troubleshooting#iframe]]
+* [[Javascript|Data-Collector-FAQ-and-Troubleshooting#JavaScript]]
 * [[Session Identifier|Data-Collector-FAQ-and-Troubleshooting#session-identifier]]
-* [[Image|Data-Collector-FAQ-and-Troubleshooting#image]]
 * [[Troubleshooting|Data-Collector-FAQ-and-Troubleshooting#troubleshooting]]
   
 
