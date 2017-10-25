@@ -33,7 +33,7 @@ _Quick links_
     Yes, it must be alpha-numeric with a minimum of 10 and a maximum of 32 characters.
  
 **Q:** What should I use for the session identifier?  
-    The merchant determines, as long as the limitation guidelines are followed. Many merchants use a portion of the application session that is generated when the page is created as the session identifier.
+    The merchant may determine what is used, as long as the limitation guidelines are followed. Potential identifiers include the unique web session, UNIX time stamp, and order number appended by time stamp.
  
 #### Troubleshooting
  
