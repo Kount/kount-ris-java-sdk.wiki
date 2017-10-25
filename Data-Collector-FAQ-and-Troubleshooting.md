@@ -1,6 +1,6 @@
 _Quick links_
 * [[General Questions|Data-Collector-FAQ-and-Troubleshooting#general]]
-* [[Javascript|Data-Collector-FAQ-and-Troubleshooting#JavaScript]]
+* [[JavaScript|Data-Collector-FAQ-and-Troubleshooting#JavaScript]]
 * [[Session Identifier|Data-Collector-FAQ-and-Troubleshooting#session-identifier]]
 * [[Troubleshooting|Data-Collector-FAQ-and-Troubleshooting#troubleshooting]]
   
