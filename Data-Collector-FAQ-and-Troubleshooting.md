@@ -35,9 +35,6 @@ _Quick links_
 **Q:** What should I use for the session identifier?  
     The merchant determines, as long as the limitation guidelines are followed. Many merchants use a portion of the application session that is generated when the page is created as the session identifier.
  
-**Q:** What happens when a user leaves the page after a session identifier has been created then returns to finish the order?  
-    There can be multiple session identifiers created, only the last session will be used to join with the RIS transaction.
- 
 #### Troubleshooting
  
 **Q:** Is the correct Kount URL being used?  
