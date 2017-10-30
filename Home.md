@@ -23,7 +23,7 @@ For a complete Kount integration you will need to include the Device Data Collec
 Refer to the dedicated [[Release Notes|https://github.com/Kount/kount-ris-java-sdk/blob/master/RELEASE-NOTES.md]] information from the SDK code repository.
 
 ## Quick links
-* [Kount RIS Full Technical Documentation / Reference](https://support.kount.com/@api/deki/files/396/spec_guide.pdf)
+* [Kount RIS Full Technical Documentation / Reference](https://github.com/Kount/Kount.github.io/blob/master/ris-sdk/specguide696.pdf)
 * [Kount RIS SDK Javadoc](https://kount.github.io/kount-ris-java-sdk/javadoc)
 * [Integration tests](https://github.com/Kount/kount-ris-java-sdk/tree/master/sdk-integration-tests)
 
