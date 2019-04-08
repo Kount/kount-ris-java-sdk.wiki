@@ -4,7 +4,7 @@ An example would be if a merchant wanted to submit a RIS request that would retu
 
 Predictive Responses are created using the UDF (User Defined Fields) override option. These User Defined Fields do not need to be created through the Agent Web Console, they can be simply passed in as additional fields in the Predictive Response RIS inquiry.
  
-:warning: In order to create a Predictive Response RIS Inquiry, the request must contain a specific email parameter in the EMAL field: `predictive@Kount.com`.
+:warning: In order to create a Predictive Response RIS Inquiry, the request must contain a specific email parameter in the EMAL field: `predictive@kount.com`. The email address is case sensitive and must be in all lower case letters.
  
 All other elements of the RIS request you submit must be valid elements and contain the minimum set of
 required RIS keys.
