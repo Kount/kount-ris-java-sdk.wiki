@@ -37,7 +37,7 @@ _Quick links_
 #### Troubleshooting
  
 **Q:** Is the correct Kount URL being used?  
-    Verify that the correct Kount Data Collector URL is being used. (Sandbox: https://sandbox02.kaxsdc.com; Production: https://prod01.kaxsdc.com.)
+    Verify that the correct Kount Data Collector URL is being used.
  
 **Q:** Have appropriate DNS entries, NATs, and firewall settings been configured correctly?  
     Due to the security concerns regarding test environments or production environment the merchant’s network operations may need to verify that proper access is available.
