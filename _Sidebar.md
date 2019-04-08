@@ -21,7 +21,7 @@
     * [[Optional Parameters|Request-types-and-Parameters#optional-parameters]]
     * [[User-defined Fields|Request-types-and-Parameters#user-defined-fields]]
     * [[Predictive Response|Request-types-and-parameters#predictive-response]]
-* [[ Kount Data Collector | Kount-Data-collector ]]
+* [[ Kount Data Collector | https://github.com/Kount/Kount.github.io/wiki/Data-Collector ]]
     * [[ Data Collector| Kount-Data-collector#data-collector ]]
     * [[ Session Id | Kount-Data-collector#session-id-discussion ]]
     * [[ Web Clients or Browser | Kount-Data-collector#web-clients-or-browser ]]
