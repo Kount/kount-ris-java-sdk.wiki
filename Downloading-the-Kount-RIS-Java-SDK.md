@@ -1,4 +1,4 @@
-We provide a couple of ways to obtain the Java SDK: either retrieving it as an [[Apache Maven|http://maven.apache.org]] dependency (**Coming Soon**), or building the binary `.jar` file from source.
+We provide a couple of ways to obtain the Java SDK: either retrieving it as an [[Apache Maven|http://maven.apache.org]] dependency (preferred), or building the binary `.jar` file from source.
 
 ### Maven dependency
 
@@ -12,8 +12,7 @@ A dependency `.jar` can be obtained using the following dependency descriptor in
   <version>${kount.sdk.version}</version>
 </dependency>
 ```
-where `${kount.sdk.version}` is the library release which you are going to use (usually latest, currently `6.5.0` 
-**Coming Soon**
+where `${kount.sdk.version}` is the library release which you are going to use
 
 ### Building the SDK from sources
 
